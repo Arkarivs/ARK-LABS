@@ -5,7 +5,11 @@ body {
 
 h1 {
   color: #49D9C2;
-  text-align: center;  
+  text-align: center;
+  font-family: "orbitron",sans-serif;
+  letter-spacing: 7.5px;
+  font-size: 50px;
+  margin-bottom: 50px;
 }
 
 p {
@@ -22,3 +26,37 @@ a {
 a:hover {
     color: #A7FFF0;
 }   
+
+li {
+     background-color: #143238;
+     display: inline-block;
+     padding: 10px;
+     border-radius: 10px;
+     margin: 5px;
+     transition-timing-function: ease;
+     transition-duration: 0.5s;
+     box-shadow: 1px 1px 2.5px black;
+     
+}
+
+li:hover {
+     background-color: #20504E;
+     transform: translate(0px,-5px);
+     box-shadow: 5px 5px 5px black;
+}
+
+ul {
+     text-align: center;
+}
+
+h2 {
+     text-align: center;
+     color: #49D9C2;
+     font-family: "orbitron",sans-serif;
+     font-size: 24px;
+} 
+
+@font-face {
+     font-family: orbitron;
+     src: url(fonts/orbitron-bold-webfont.woff);
+}
